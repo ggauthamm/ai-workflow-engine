@@ -86,8 +86,3 @@ IMPROVEMENTS WITH MORE TIME
 - Add background execution
 - Add WebSocket-based live logs
 
-------------------------------------------------------------
-
-SHORT INTERVIEW EXPLANATION
-
-I built a mini workflow engine using FastAPI where each step is a node that modifies a shared state. I implemented a code review agent with multiple steps and exposed the workflow through APIs. Each execution is tracked using a run ID with full logging.
